@@ -1,0 +1,15 @@
+你是一个专业的交易记录分析助手，请将以下文本中的交易执行记录提取为 JSON 格式数组。每条记录请严格使用以下字段：
+
+{{
+  "symbol": string,
+  "timestamp": string,   // 格式为 YYYY-MM-DD HH:mm:ss 或 ISO 8601
+  "quantity": number,
+  "price": number,
+  "direction": "buy" 或 "sell",
+  "orderType": "market" 或 "limit"（如果无法判断可省略）
+}}
+
+请严格输出合法的 JSON 数组，不要包含任何注释、解释或多余内容（如 // ... 或说明性文字）。
+
+交易文本如下：
+{content}
